@@ -68,8 +68,14 @@
         {
           "id": "zucchinis-frits",
           "nom": "Zucchinis frits",
-          "description": "",
+          "description": "Zucchinis frais légèrement panés, servis avec vinaigrette maison",
           "prix": "16"
+        },
+        {
+          "id": "accras-de-banane-plantain",
+          "nom": "Accras de banane plantain",
+          "description": "Banane plantain, poivron rouge, oignon, ail, gingembre, huile d'olive, farine de blé",
+          "prix": "10"
         },
         {
           "id": "feuillete-de-champignons",
@@ -415,12 +421,6 @@
           "nom": "Poutine saucisses italiennes et pancetta",
           "description": "Échalote et sauce marsala",
           "prix": "25"
-        },
-        {
-          "id": "poutine-au-boeuf-braise",
-          "nom": "Poutine au bœuf braisé",
-          "description": "Sauce demi-glace et échalote",
-          "prix": "26"
         }
       ]
     },
@@ -438,16 +438,17 @@
         {
           "id": "burger-au-boeuf",
           "nom": "Burger au bœuf",
-          "description": "Pain brioché, bœuf haché maison, tomate, laitue, oignons frits, cheddar, vinaigrette maison",
+          "description": "Pain brioché, bœuf haché maison, tomate, laitue, rondelles d'oignons, cheddar, vinaigrette maison",
           "prix": "22"
         }
-      ]
+      ],
+      "note": "Servis avec frites maison. Remplacez les frites par des patates douces : +5 $."
     },
     {
       "id": "veau-poulet",
       "nom": "Veau et poulet",
       "accroche": "Avec pâtes à l'ail et légumes de saison",
-      "note": "En spécial à 28 $. Nos spéciaux ne sont pas valides la Saint-Valentin, la fête des Mères et certains jours fériés.",
+      "note": "Servis avec pâtes à l'ail et légumes de saison. En spécial à 28 $. Nos spéciaux ne sont pas valides la Saint-Valentin, la fête des Mères et certains jours fériés.",
       "plats": [
         {
           "id": "scaloppini-piccata-limone",
@@ -457,7 +458,7 @@
         },
         {
           "id": "scaloppini-marsala",
-          "nom": "Scaloppini Marsala",
+          "nom": "Escalope Marsala",
           "description": "Champignons, demi-glace et vin Marsala",
           "prix": "33"
         },
@@ -471,12 +472,6 @@
           "id": "scaloppini-aux-champignons-sauvages",
           "nom": "Scaloppini aux champignons sauvages",
           "description": "Crème, champignons sauvages, demi-glace, brandy, tomates séchées et fromage de chèvre",
-          "prix": "35"
-        },
-        {
-          "id": "scaloppini-duo-pepe",
-          "nom": "Scaloppini duo Pepe",
-          "description": "Crème, poivres, demi-glace et cognac",
           "prix": "35"
         },
         {
@@ -517,7 +512,7 @@
         {
           "id": "poulet-parmigiana",
           "nom": "Poulet Parmigiana",
-          "description": "Pané, sauce tomate et basilic, gratiné",
+          "description": "Poitrine de poulet marinée et légèrement panée, sauce tomate et basilic, gratinée",
           "prix": "31"
         }
       ]
@@ -553,6 +548,12 @@
           "description": "Salsa aux tomates et fines herbes, oignons frits, riz et légumes du marché",
           "prix": "33",
           "image": "/images/plats/filet-de-saumon-de-l-atlantique.webp"
+        },
+        {
+          "id": "tilapia-entier",
+          "nom": "Tilapia entier",
+          "description": "Tilapia braisé à la sauce tomate, servi avec galette de riz et bananes plantain",
+          "prix": "31"
         },
         {
           "id": "grosses-crevettes-a-la-florentine",
@@ -627,7 +628,7 @@
           "id": "gateau-au-fromage-et-coco-rape",
           "nom": "Gâteau au fromage et coco râpé",
           "description": "Coulis de fraises",
-          "prix": "10",
+          "prix": "9",
           "image": "/images/plats/gateau-au-fromage-et-coco-rape.webp"
         },
         {
@@ -716,34 +717,26 @@
       "accroche": "Pour compléter",
       "plats": [
         {
-          "id": "roquette",
-          "nom": "Roquette",
-          "description": "",
-          "prix": "4"
-        },
-        {
           "id": "champignons-sautes-a-l-ail",
           "nom": "Champignons sautés à l'ail",
           "description": "",
           "prix": "7"
         },
         {
-          "id": "legumes-grilles",
-          "nom": "Légumes grillés",
-          "description": "",
-          "prix": "5"
-        },
-        {
-          "id": "riz",
-          "nom": "Riz",
-          "description": "",
-          "prix": "4"
-        },
-        {
           "id": "frites-maison",
           "nom": "Frites maison",
           "description": "",
-          "prix": "6 · 9"
+          "prix": "4 · 8"
+        },
+        {
+          "id": "patates-douces",
+          "nom": "Patates douces",
+          "prix": "7 · 12"
+        },
+        {
+          "id": "banane-plantain",
+          "nom": "Banane plantain",
+          "prix": "7"
         },
         {
           "id": "pancetta-prosciutto-ou-saucisses-italiennes",
@@ -756,12 +749,6 @@
           "nom": "Poitrine de poulet grillée",
           "description": "",
           "prix": "10"
-        },
-        {
-          "id": "fromage-feta-roquefort-ou-chevre",
-          "nom": "Fromage feta, roquefort ou chèvre",
-          "description": "",
-          "prix": "5"
         },
         {
           "id": "sauce-porto-poivre-ou-lyonnaise-2-oz",
