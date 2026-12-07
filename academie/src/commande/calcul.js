@@ -146,9 +146,12 @@ export function creerCalcul({ menu, commande: C }) {
     const sousTotal = round(det.reduce((s, l) => s + (l.prix ?? 0) * l.qte, 0));
     const rabais = [];
     for (const r of C.rabais ?? []) {
-      if (!r.jours?.includes(jour)) continue;
-      const qte = det.filter((l) => r.categories.includes(l.categorie)).reduce((n, l) => n + l.qte, 0);
-      if (qte) rabais.push({ libelle: r.libelle, montant: round(r.montant * qte) });
+      if (r.jours && !r.jours.includes(jour)) continue;
+      const vises = det.filter((l) => r.categories.includes(l.categorie));
+      const montant = r.pourcentage
+        ? (vises.reduce((s, l) => s + (l.prix ?? 0) * l.qte, 0) * r.pourcentage) / 100
+        : (r.montant ?? 0) * vises.reduce((n, l) => n + l.qte, 0);
+      if (montant > 0) rabais.push({ libelle: r.libelle, montant: round(montant) });
     }
     const totalRabais = round(rabais.reduce((s, r) => s + r.montant, 0));
     const frais = mode === 'livraison' ? secteur?.frais ?? 0 : 0;

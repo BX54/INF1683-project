@@ -59,7 +59,7 @@ test('le total est recalculé par le serveur (un total envoyé est ignoré)', ()
 test('spécial pâtes classiques le mardi, minimum après rabais', () => {
   const p = preparer(base({ lignes: [{ id: 'spaghetti-bolognese', format: '', qte: 2 }] }), { maintenant: MARDI_14H });
   assert.equal(p.status, 200);
-  assert.match(p.message.rabais, /− 6 \$/);
+  assert.match(p.message.rabais, /− 4,20 \$/); // 10 % de 2 × 21 $
 });
 
 test('refus : plat inconnu, format inventé, quantité, hors zone, créneau passé, prix du marché', () => {

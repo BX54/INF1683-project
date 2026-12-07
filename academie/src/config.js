@@ -170,8 +170,9 @@ export const COMMANDE = {
   // Option « sans gluten » proposée pour ces catégories de menu.json
   sansGluten: { categories: ['pates', 'specialites'], supplement: 3 },
 
-  // Rabais automatiques. jours : 0 = dimanche … 6 = samedi (jour de la livraison / cueillette).
+  // Rabais automatiques : « pourcentage » (ex. 10) ou « montant » en $ par plat.
+  // jours (facultatif) : 0 = dimanche … 6 = samedi ; sans « jours », le rabais vaut tous les jours.
   rabais: [
-    { libelle: 'Spécial pâtes classiques (dimanche au mercredi)', categories: ['pates'], jours: [0, 1, 2, 3], montant: 3 },
+    { libelle: 'Spécial pâtes classiques (10 %)', categories: ['pates'], pourcentage: 10 },
   ],
 };
