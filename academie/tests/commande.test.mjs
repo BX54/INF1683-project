@@ -62,6 +62,12 @@ test('spécial pâtes classiques le mardi, minimum après rabais', () => {
   assert.match(p.message.rabais, /− 4,20 \$/); // 10 % de 2 × 21 $
 });
 
+test('pas de spécial pâtes le jeudi', () => {
+  const p = preparer(base({ lignes: [{ id: 'spaghetti-bolognese', format: '', qte: 2 }], quand: { type: 'heure', date: '2026-11-12', heure: '18:30' } }), { maintenant: new Date('2026-11-12T19:00:00Z') });
+  assert.equal(p.status, 200);
+  assert.doesNotMatch(p.message.rabais, /pâtes/);
+});
+
 test('refus : plat inconnu, format inventé, quantité, hors zone, créneau passé, prix du marché', () => {
   const cas = [
     base({ lignes: [{ id: 'plat-invente', qte: 1 }] }),

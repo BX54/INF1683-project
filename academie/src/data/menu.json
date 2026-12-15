@@ -184,7 +184,7 @@
       "id": "pates",
       "nom": "Pâtes classiques",
       "accroche": "Sauces faites maison, sur place",
-      "note": "En spécial : 10 % de rabais sur nos pâtes classiques. Toutes nos sauces sont faites maison, sur place. Option sans gluten : +3 $. Nos spéciaux ne sont pas valides la Saint-Valentin, la fête des Mères et certains jours fériés.",
+      "note": "Du dimanche au mercredi : 10 % de rabais sur nos pâtes classiques. Toutes nos sauces sont faites maison, sur place. Option sans gluten : +3 $. Nos spéciaux ne sont pas valides la Saint-Valentin, la fête des Mères et certains jours fériés.",
       "plats": [
         {
           "id": "fettucini-primavera",
@@ -236,7 +236,7 @@
       "id": "specialites",
       "nom": "Spécialités pâtes",
       "accroche": "Nos pâtes signature",
-      "note": "En spécial à 20 $. Nos spéciaux ne sont pas valides la Saint-Valentin, la fête des Mères et certains jours fériés. Option sans gluten : +3 $.",
+      "note": "Du dimanche au mercredi : en spécial à 20 $. Option sans gluten : +3 $. Nos spéciaux ne sont pas valides la Saint-Valentin, la fête des Mères et certains jours fériés.",
       "plats": [
         {
           "id": "spaghetti-carbonara",
@@ -336,7 +336,7 @@
       "id": "moules",
       "nom": "Moules et frites",
       "accroche": "Servies avec frites maison",
-      "note": "En spécial à 20 $. Nos spéciaux ne sont pas valides la Saint-Valentin, la fête des Mères et certains jours fériés.",
+      "note": "Du dimanche au mercredi : en spécial à 20 $. Nos spéciaux ne sont pas valides la Saint-Valentin, la fête des Mères et certains jours fériés.",
       "plats": [
         {
           "id": "moules-flamande",
@@ -448,7 +448,7 @@
       "id": "veau-poulet",
       "nom": "Veau et poulet",
       "accroche": "Avec pâtes à l'ail et légumes de saison",
-      "note": "Servis avec pâtes à l'ail et légumes de saison. En spécial à 28 $. Nos spéciaux ne sont pas valides la Saint-Valentin, la fête des Mères et certains jours fériés.",
+      "note": "Servis avec pâtes à l'ail et légumes de saison. Tous les jeudis : nos plats de veau en spécial à 28 $. Nos spéciaux ne sont pas valides la Saint-Valentin, la fête des Mères et certains jours fériés.",
       "plats": [
         {
           "id": "scaloppini-piccata-limone",

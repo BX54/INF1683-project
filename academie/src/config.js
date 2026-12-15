@@ -173,6 +173,6 @@ export const COMMANDE = {
   // Rabais automatiques : « pourcentage » (ex. 10) ou « montant » en $ par plat.
   // jours (facultatif) : 0 = dimanche … 6 = samedi ; sans « jours », le rabais vaut tous les jours.
   rabais: [
-    { libelle: 'Spécial pâtes classiques (10 %)', categories: ['pates'], pourcentage: 10 },
+    { libelle: 'Spécial pâtes classiques (dimanche au mercredi, 10 %)', categories: ['pates'], jours: [0, 1, 2, 3], pourcentage: 10 },
   ],
 };
