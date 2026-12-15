@@ -1,4 +1,4 @@
 # Code QR « avis Google » (impression/avis-google-*.pdf) : le QR imprimé pointe vers /avis.
 # Pour changer la destination sans réimprimer, remplacer seulement l'adresse ci-dessous
 # (idéalement par le lien « Demander des avis » de la fiche Google : https://g.page/r/.../review).
-/avis  https://www.google.com/maps/search/?api=1&query=Restaurant%20L%27Acad%C3%A9mie%20Gatineau%2025%20chemin%20de%20la%20Savane  302
+/avis  https://search.google.com/local/writereview?placeid=ChIJI-uR50AbzkwR_-qJH9SqDX0  302
