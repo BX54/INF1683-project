@@ -19,6 +19,26 @@ def spaced(c, txt, x, y, font, size, track, color, center=True):
     for ch in txt:
         c.drawString(cx, y, ch); cx += pdfmetrics.stringWidth(ch, font, size) + track
 
+
+import math
+def etoiles(c, cx, y, r, pas):
+    # 5 étoiles dorées
+    for i in range(5):
+        x0 = cx + (i - 2) * pas; p = c.beginPath()
+        for k in range(10):
+            a = math.pi / 2 + k * math.pi / 5; rr = r if k % 2 == 0 else r * 0.42
+            (p.moveTo if k == 0 else p.lineTo)(x0 + rr * math.cos(a), y + rr * math.sin(a))
+        p.close(); c.setFillColor(ORC); c.drawPath(p, fill=1, stroke=0)
+
+def google(c, cx, y, size):
+    # mot « Google » dans ses couleurs, sur pastille ivoire pour la lisibilité
+    cols = ['#4285F4', '#EA4335', '#FBBC05', '#4285F4', '#34A853', '#EA4335']
+    w = pdfmetrics.stringWidth('Google', 'MRSB', size)
+    c.setFillColor(IVOIRE); c.roundRect(cx - w / 2 - 4.5 * mm, y - 3 * mm, w + 9 * mm, 8.6 * mm, 4.3 * mm, fill=1, stroke=0)
+    x = cx - w / 2; c.setFont('MRSB', size)
+    for ch, col in zip('Google', cols):
+        c.setFillColor(HexColor(col)); c.drawString(x, y, ch); x += pdfmetrics.stringWidth(ch, 'MRSB', size)
+
 def panneau(c, ox, oy, W, H):
     c.setFillColor(NOIR); c.rect(ox, oy, W, H, fill=1, stroke=0)
     c.setStrokeColor(OR); c.setLineWidth(0.6); m = 6 * mm
@@ -29,19 +49,22 @@ def panneau(c, ox, oy, W, H):
     spaced(c, 'RESTAURANT · APPORTEZ VOTRE VIN', cx, y - 6.5 * mm, 'MRSB', 6.2, 1.6, OR)
     c.setFont('PFI', 19); c.setFillColor(ORC); c.drawCentredString(cx, y - 19 * mm, 'Votre avis compte')
     # QR sur fond ivoire
-    s = 52 * mm; qx = cx - s / 2; qy = y - 26 * mm - s
+    s = 44 * mm; qx = cx - s / 2; qy = y - 28.5 * mm - s
     c.setFillColor(IVOIRE); c.roundRect(qx - 4 * mm, qy - 4 * mm, s + 8 * mm, s + 8 * mm, 2.5 * mm, fill=1, stroke=0)
     n = len(mat); cell = s / n; c.setFillColor(NOIR)
     for r, row in enumerate(mat):
         for col, v in enumerate(row):
             if v: c.rect(qx + col * cell, qy + s - (r + 1) * cell, cell + 0.05, cell + 0.05, fill=1, stroke=0)
-    ty = qy - 13 * mm
-    spaced(c, 'LAISSEZ-NOUS UN AVIS GOOGLE', cx, ty, 'MRSB', 7.6, 1.8, IVOIRE)
-    c.setFont('MR', 7.2); c.setFillColor(HexColor('#b9b2a6'))
-    c.drawCentredString(cx, ty - 6 * mm, 'Merci d’avoir partagé notre table !')
-    c.drawCentredString(cx, ty - 10 * mm, 'Visez le code avec votre téléphone.')
-    c.setStrokeColor(OR); c.setLineWidth(0.4); c.line(cx - 10 * mm, ty - 16 * mm, cx + 10 * mm, ty - 16 * mm)
-    c.setFont('MR', 6.6); c.setFillColor(OR); c.drawCentredString(cx, ty - 22 * mm, 'restaurantlacademiegatineau.com')
+    ty = qy - 10 * mm
+    etoiles(c, cx, ty, 3.1 * mm, 7.6 * mm)
+    ty -= 10.5 * mm
+    google(c, cx, ty, 15)
+    ty -= 7 * mm
+    spaced(c, 'LAISSEZ-NOUS UN AVIS', cx, ty, 'MRSB', 7.2, 1.8, IVOIRE)
+    c.setFont('MR', 7); c.setFillColor(HexColor('#b9b2a6'))
+    c.drawCentredString(cx, ty - 5.5 * mm, 'Merci d’avoir partagé notre table !')
+    c.setStrokeColor(OR); c.setLineWidth(0.4); c.line(cx - 10 * mm, ty - 10 * mm, cx + 10 * mm, ty - 10 * mm)
+    c.setFont('MR', 6.6); c.setFillColor(OR); c.drawCentredString(cx, ty - 15 * mm, 'restaurantlacademiegatineau.com')
 
 # 1) Carte simple 10 × 15 cm (pour présentoir / porte-menu)
 W, H = 100 * mm, 150 * mm
